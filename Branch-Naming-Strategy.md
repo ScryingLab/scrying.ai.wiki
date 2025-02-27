@@ -2,8 +2,7 @@
 # Branch Naming Strategy
 
 ## Overview
-This document defines the branch naming conventions used in the `ScryingAI` repository. The goal is to maintain a structured and predictable workflow that supports ephemeral environments and CI/CD automation.
-
+This document defines the branch naming conventions used in the `scrying.ai` repository.
 ## Branch Naming Conventions
 
 | Branch Type       | Pattern                      | Purpose                                        |
