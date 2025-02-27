@@ -1,7 +1,7 @@
 # Pull Request Workflow with Ephemeral Environments
 
 ## Overview
-This document describes how pull requests (PRs) are handled in the `ScryingAI` repository, including the automated creation and cleanup of ephemeral environments.
+This document describes how pull requests (PRs) are handled in the `scrying,ai` repository, including the automated creation and cleanup of ephemeral environments.
 
 ## PR Workflow
 
