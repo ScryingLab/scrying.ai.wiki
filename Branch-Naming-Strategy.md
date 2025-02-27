@@ -1,7 +1,8 @@
-# Branch Naming Strategy for Ephemeral Environments
+
+# Branch Naming Strategy
 
 ## Overview
-This document outlines the branch naming conventions and CI/CD workflow for managing ephemeral environments in the `ScryingAI` repository. The goal is to ensure a structured approach to branch management while enabling automated, temporary environments for pull requests.
+This document defines the branch naming conventions used in the `ScryingAI` repository. The goal is to maintain a structured and predictable workflow that supports ephemeral environments and CI/CD automation.
 
 ## Branch Naming Conventions
 
@@ -13,44 +14,22 @@ This document outlines the branch naming conventions and CI/CD workflow for mana
 | **Hotfix Branches** | `hotfix/{short-description}`  | Critical production fixes.                     |
 | **Release Tags** | `vX.Y.Z`                     | Tagged versions for deployments.               |
 
-## Workflow
+## Guidelines
 
-### 1. Create a Feature Branch
+1. **Feature branches should be short-lived** and regularly rebased on `main` before merging.
+2. **Branch names should be descriptive** and use dashes (`-`) instead of spaces or underscores.
+3. **Avoid long-lived branches**—all work should merge into `main` via PRs.
+
+## Example Branches
+
 ```
-git checkout -b feature/add-user-auth
+feature/add-login-page
+feature/update-search-indexing
+fix/cache-expiry-bug
+hotfix/security-patch-2024-03
 ```
-A feature branch is created for new work. 
-
-### 2. Push and Open a PR
-- CI/CD detects `feature/*` branches and deploys a temporary PR environment.
-- The environment is dynamically assigned a subdomain:  
-  Example: `feature/add-login-page` → `pr-123.scrying.ai`.
-
-### 3. Test in the PR Environment
-- Team members validate functionality in the ephemeral environment.
-
-### 4. Merge PR into `main`
-```
-git merge feature/add-user-auth
-```
-- PR merges into `main`, triggering deployment to the validation or staging environment.
-
-### 5. Close PR and Cleanup
-- CI/CD detects PR closure and automatically destroys the ephemeral environment.
-
-## CI/CD Pipeline Rules
-
-1. **Ephemeral Environments for Feature Branches**
-   - Any branch matching `feature/*` deploys to a temporary PR environment.
-   - Example: `feature/add-login-page` → `pr-123.scrying.ai`.
-
-2. **Persistent Environments for `main`**
-   - Merges into `main` deploy to staging and then to production after approval.
-
-3. **Auto-Cleanup on PR Close**
-   - When a PR is merged or closed, the corresponding ephemeral environment is deleted.
 
 ## Summary
-- Use `feature/*` for auto-deploying PR environments.
-- Ensure branch names map predictably to environments (`pr-123.scrying.ai`).
-- Configure CI/CD to deploy and clean up environments dynamically.
+- Feature work should use the `feature/*` pattern.
+- Bug fixes should follow `fix/*`, while critical hotfixes use `hotfix/*`.
+- All work is merged into `main` via PRs.
