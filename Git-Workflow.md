@@ -13,8 +13,8 @@
 
 
 3. **Pull Requests** should have a descriptive title referencing the issue. For example:  
-   - [Feature] Add login page (#42)  
-   - [Fix] Resolve cache expiry bug (#56)  
+   - (#42) Add login page
+   - (#56) Resolve cache expiry bug 
 
 4. **Rebase** branches onto main regularly and before opening pull requests.  
 
