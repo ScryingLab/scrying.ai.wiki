@@ -1,3 +1,4 @@
+```mermaid
 flowchart TB
     subgraph Backend ["Backend Services"]
         direction TB
@@ -35,3 +36,4 @@ flowchart TB
     API --> |Transcript| Suggestion
     Suggestion --> |Suggestion| API    
     API --> |Transcript| Backend
+```
