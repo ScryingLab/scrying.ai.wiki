@@ -11,8 +11,8 @@
       hotfix/78-security-patch  
 
 2. **Commits** should use a conventional style. For example:  
-   feat(app): add search indexing (#78)  
-   fix(client): resolve cache expiry logic (#56)  
+   feat: add search indexing (#78)  
+   fix: resolve cache expiry logic (#56)  
 
 3. **Pull Requests** should have a descriptive title referencing the issue. For example:  
    [Feature] Add login page (#42)  
@@ -37,8 +37,8 @@ Keep branch names short and descriptive, using dashes instead of spaces or under
 We follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). Common types include feat, fix, docs, refactor, test, and chore.  
 
 Examples:  
-   feat(app.js): add login page (#42)  
-   fix(api.ts): cache expiry bug (#56)  
+   feat: add login page (#42)  
+   fix: cache expiry bug (#56)  
 
 ## 4. Pull Request Process
 - Rebase onto main before creating a PR.  
