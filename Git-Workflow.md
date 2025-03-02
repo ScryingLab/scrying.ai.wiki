@@ -1,8 +1,5 @@
 # Git Workflow
 
-## Overview
-This document outlines our branching strategy, commit conventions, and pull request process, ensuring a clean and structured repository.
-
 ## 1. Key Practices
 1. **Branches** must include the issue number and follow one of these patterns:  
    - feature/{issue-number}-{short-description}  
