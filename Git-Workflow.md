@@ -7,6 +7,7 @@
       feature/42-login-page  
       fix/56-cache-bug  
       hotfix/78-security-patch  
+[Branching Strategy] (https://github.com/ScryingLab/scrying.ai/wiki/Branch-Strategy#branching-strategy)
 
 2. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) should use a conventional style. For example:  
    feat: add search indexing (#78)  
