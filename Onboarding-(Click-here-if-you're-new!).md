@@ -12,7 +12,7 @@ Welcome to the **Scrying.ai** project! Here’s a quick start guide for new cont
    - Look at our main [GitHub Issues](https://github.com/ScryingLab/scrying.ai/issues) board for open tasks.  
    - If you’re not sure where to start, ask in Discord for a “good first issue.”  
    - Interested in a specific role? Use these links to see open issues labeled for that role:
-     - [role: AI Engineer](https://github.com/ScryingLab/scrying.ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+AI+%26+Engineer%22)
+     - [role: AI Engineer](https://github.com/ScryingLab/scrying.ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+AI+Engineer%22)
      - [role: Backend Developer](https://github.com/ScryingLab/scrying.ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+Backend+Developer%22)
      - [role: DevOps](https://github.com/ScryingLab/scrying.ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+DevOps%22)
      - [role: Frontend Developer](https://github.com/ScryingLab/scrying.ai/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+Frontend+Developer%22)
